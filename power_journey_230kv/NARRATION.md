@@ -24,7 +24,7 @@ A pacing table with measured word counts is at the end of this file.
 
 **[0:36]** Push hard instead — two hundred thirty thousand volts. Same power, four hundred amps… and the losses collapse *thirteen-thousand-fold*, to one percent.
 
-**[0:46]** That's the whole trick. It's why the journey to your outlet begins at absurd, lethal voltage.
+**[0:46]** That's the whole trick. Why your power begins lethal.
 
 ---
 
@@ -34,7 +34,7 @@ A pacing table with measured word counts is at the end of this file.
 
 **[0:57]** Here's the route. A two-hundred-thirty-kilovolt line — painted red-orange — runs cross-country to a substation at the edge of town: a gauntlet of machines, each one a lesson somebody learned the hard way.
 
-**[1:10]** Out the far side, at four kilovolts — teal, from here on — a feeder winds toward your street.
+**[1:10]** Out the far side: four kilovolts — teal from here on — winding toward your street.
 
 **[1:16]** Let's walk it… device by device.
 
@@ -48,9 +48,9 @@ A pacing table with measured word counts is at the end of this file.
 
 **[1:41]** Three conductors, because power rides three-phase alternating current: three sine waves at sixty hertz, each a third of a beat behind the last.
 
-**[1:51]** But the tower is grounded steel — you can't bolt two hundred thirty thousand volts straight to it. So the wire hangs from a chain of glass discs — an insulator string. Each disc withstands fifteen, twenty thousand volts; stack a dozen or more, and the voltage divides safely down the chain.
+**[1:51]** But the tower is grounded steel — you can't bolt two hundred thirty thousand volts to it. So the wire hangs from a chain of glass discs: an insulator string. Each disc withstands fifteen or twenty thousand volts; stack a dozen, and the voltage divides safely down the chain.
 
-**[2:08]** And the ripples? They stretch the surface path — so rain can't paint a conductive shortcut from wire to steel.
+**[2:08]** The ripples stretch the surface path — so rain can't paint a shortcut from wire to steel.
 
 **[2:15]** Now, the two thin wires at the very top carry no power at all. They're lightning rods stretched a hundred miles long — strikes hit *them*, and drain down the tower legs into the earth.
 
@@ -118,7 +118,7 @@ A pacing table with measured word counts is at the end of this file.
 
 **[6:50]** You don't. You measure a scale model of it. Instrument transformers.
 
-**[6:57]** A current transformer is a ring of steel around the conductor. The line passes through once; hundreds of turns wrap the ring — and twelve hundred amps in the line become five faithful amps in the loop. Same shape, same timing… safe to handle.
+**[6:57]** A current transformer is a ring of steel around the conductor. The line passes through once; hundreds of turns wrap the ring — so twelve hundred amps become five faithful amps in the loop. Same shape, same timing… safe to handle.
 
 **[7:12]** A potential transformer scales *voltage* the same way: two hundred thirty thousand volts becomes about a hundred, every wiggle preserved. At this voltage, usually with a capacitive divider doing the first big step.
 
@@ -142,7 +142,7 @@ A pacing table with measured word counts is at the end of this file.
 
 **[8:42]** Even the lost sliver is a building-sized heater. So the works live drowned in mineral oil — insulation and coolant at once. Hot oil rises, sheds heat through the radiator fins, sinks back cold… the transformer breathes.
 
-**[8:57]** And the one moving part — the tap changer — a motorized selector adding or dropping a few turns as the city's load swells and shrinks. It's why your lamps hold steady all evening.
+**[8:57]** And the one moving part — the tap changer: a motorized selector adding or dropping turns as load swells and shrinks. It's why your lamps hold steady.
 
 **[9:07]** One honest footnote: real grids usually step down in stages. We've compressed the journey into one bold hop.
 
@@ -158,11 +158,11 @@ A pacing table with measured word counts is at the end of this file.
 
 **[9:54]** Still faulted? It retries, slower… then locks out, isolating that stretch until a crew arrives.
 
-**[10:03]** And for the side taps, the fused cutout: a silver link that melts under sustained fault current. The tube blasts the arc out, and the holder drops open and dangles — a fault flag a lineman can spot from the road.
+**[10:03]** For the side taps: the fused cutout. A silver link melts under fault current, the tube blasts the arc out, and the holder drops open and dangles — a flag visible from the road.
 
 **[10:16]** They're choreographed: quick recloser trips spare the fuses during temporary faults; a *permanent* fault melts only its own lateral's fuse. The smallest possible piece of the grid goes dark.
 
-**[10:27]** Without them? One squirrel… whole neighborhoods, for hours.
+**[10:27]** Without them: one squirrel, neighborhoods dark.
 
 ---
 
@@ -204,18 +204,18 @@ A pacing table with measured word counts is at the end of this file.
 
 | Segment | Window | Duration | Words | Effective wpm |
 |---|---|---:|---:|---:|
-| S01 · Cold Open — the paradox | 0:00 – 0:50 | 50 s | 129 | 155 |
-| S02 · Roadmap — the route | 0:50 – 1:20 | 30 s | 78 | 156 |
-| S03 · Towers, Conductors & Insulator Strings | 1:20 – 2:40 | 80 s | 201 | 151 |
+| S01 · Cold Open — the paradox | 0:00 – 0:50 | 50 s | 122 | 146 |
+| S02 · Roadmap — the route | 0:50 – 1:20 | 30 s | 75 | 150 |
+| S03 · Towers, Conductors & Insulator Strings | 1:20 – 2:40 | 80 s | 196 | 147 |
 | S04 · Surge Arrester — the gatekeeper | 2:40 – 4:00 | 80 s | 177 | 133 |
 | S05 · Disconnect Switch — the break you can see | 4:00 – 5:10 | 70 s | 151 | 129 |
 | S06 · Circuit Breaker — clearing the fault | 5:10 – 6:40 | 90 s | 213 | 142 |
-| S07 · Instrument Transformers — the senses | 6:40 – 7:45 | 65 s | 156 | 144 |
-| S08 · Power Transformer — the heart | 7:45 – 9:15 | 90 s | 230 | 153 |
-| S09 · Feeder Protection — recloser & fuses | 9:15 – 10:30 | 75 s | 185 | 148 |
+| S07 · Instrument Transformers — the senses | 6:40 – 7:45 | 65 s | 153 | 141 |
+| S08 · Power Transformer — the heart | 7:45 – 9:15 | 90 s | 224 | 149 |
+| S09 · Feeder Protection — recloser & fuses | 9:15 – 10:30 | 75 s | 176 | 141 |
 | S10 · Assembly Recap — the whole journey | 10:30 – 11:20 | 50 s | 121 | 145 |
 | S11 · Outro — one step left | 11:20 – 11:40 | 20 s | 43 | 129 |
-| **Total** | 0:00 – 11:40 | **700 s** | **1684** | **144** |
+| **Total** | 0:00 – 11:40 | **700 s** | **1651** | **142** |
 
 *"Effective wpm" divides spoken words by full segment length including animation-only beats, so actual delivery sits comfortably at a calm ~150.*
 

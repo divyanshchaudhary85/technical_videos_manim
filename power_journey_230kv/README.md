@@ -19,6 +19,8 @@ curious general viewers + engineering students.
 | `pj_assets.py` | Device builders (tower, insulator string, arrester, disconnect, breaker, CT/PT, power transformer, recloser, fused cutout…), power-flow/flux animation machinery, and the shared single-line diagram |
 | `dev_gallery.py` | Developer smoke-test that instantiates every asset (not part of the video) |
 | `render_all.sh` | Renders all 11 scenes in order |
+| `assemble_cut.py` | Joins the rendered scenes into one continuous cut by stream copy — no re-encode, no generation loss |
+| [`audio/`](audio/) | Narration tooling: parses the script's cues, builds a voice track (scratch TTS **or** your own recordings), generates subtitles, and muxes onto the video — see [`audio/README.md`](audio/README.md) |
 
 ## The scenes
 
@@ -62,6 +64,26 @@ Scene durations are locked to `NARRATION.md`: every `[MM:SS]` cue in the
 script appears in the code as `self.sync(t)` (see `PJScene.sync`), so the
 animation never drifts from the voiceover — record VO to the script, lay the
 rendered scenes back-to-back, and the cues line up.
+
+## Assembling the cut
+
+```bash
+python assemble_cut.py                 # all 11 scenes → power_journey_full_1080p.mp4
+```
+
+Stream copy, so the joined film is the exact picture the renderer produced.
+
+## Adding narration
+
+```bash
+cd audio
+python build_narration.py --engine espeak --music \
+    --video ../power_journey_full_1080p.mp4 --out ../with_vo.mp4
+```
+
+That lands a scratch voice track (plus `narration.srt`) on the cut in one
+command. To use a real voice, drop one recording per cue into `vo_takes/` and
+run with `--engine files`. Full details in [`audio/README.md`](audio/README.md).
 
 ## Editorial notes
 
