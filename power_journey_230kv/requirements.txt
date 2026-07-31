@@ -1,0 +1,10 @@
+# Manim Community ≥ 0.19 renders video via PyAV — no system ffmpeg needed.
+# System requirements beyond pip:
+#   - Cairo + Pango dev libraries to build pycairo/manimpango
+#     (Debian/Ubuntu: apt install build-essential pkg-config python3-dev
+#                     libcairo2-dev libpango1.0-dev)
+#   - a LaTeX distribution with standalone/preview + dvisvgm for MathTex
+#     (Debian/Ubuntu: apt install --no-install-recommends texlive-latex-base
+#                     texlive-latex-extra texlive-fonts-recommended dvisvgm tipa)
+manim>=0.19,<0.21
+numpy>=1.26

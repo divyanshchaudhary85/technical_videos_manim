@@ -1,0 +1,6 @@
+# Manim render outputs (regenerable — see each project's render_all.sh)
+**/media/
+__pycache__/
+*.pyc
+.venv/
+venv/
