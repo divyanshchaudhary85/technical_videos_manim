@@ -1,1 +1,1 @@
-# techinical_videos
+# technical_videos
